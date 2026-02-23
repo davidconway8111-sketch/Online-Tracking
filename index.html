@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF‑8">
+    <meta name="viewport" content="width=device‑width,initial‑scale=1.0">
+    <title>Suivi Online • Tracking Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Suivi Online</h1>
+        <p>Interface inspirée de <a href="https://suivionline.fr/" target="_blank">SuiviOnline.fr</a></p>
+    </header>
+
+    <main class="main-content">
+        <section class="tracker-input">
+            <input type="text" id="trackingNumber" placeholder="Entrez numéro de suivi…" />
+            <button id="startTrack">Suivre</button>
+        </section>
+
+        <section id="resultSection" class="hidden">
+            <div class="progress-wrapper">
+                <svg class="progress-ring" width="130" height="130">
+                    <circle class="background-ring" cx="65" cy="65" r="55"></circle>
+                    <circle class="animated-ring" cx="65" cy="65" r="55"></circle>
+                </svg>
+                <span id="percentText">0%</span>
+            </div>
+            <div id="statusMessage" class="status-text">Prêt à lancer le suivi…</div>
+        </section>
+
+        <section class="speed-control">
+            <label for="speedRange">Vitesse animation :</label>
+            <input type="range" id="speedRange" min="1" max="5" value="3">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
